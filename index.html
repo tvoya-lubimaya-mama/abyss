@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бездна</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/image/header/favicon.svg" type="image/x-icon">
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <div class="header container">
+            <div class="logo">
+                <img src="assets/image/header/logo.svg" alt="logo">
+                <p>Бездна</p>
+            </div>
+            <nav>
+                <a href="#about">О нас</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#promo">Акция</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <a href="tel:+78005553535" class="header_phone">8 (800) 555-35-35</a>
+            <button class="btn" id="call">Заказать звонок</button>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <!-- banner -->
+    <div class="banner-bg">
+        <div class="banner container">
+            <h1>Бездна</h1>
+            <p>Мы смотрим в бездну. Теперь она <br> смотрит на вас.</p>
+            <div class="btns">
+                <a href="#catalog" class="btn">Выбрать кошмар</a>
+                <a href="#about" class="btn2">Узнать о нас</a>
+            </div>
+            <small>Внимание: на сайте есть мерцание и резкие вспышки.</small>
+        </div>
+    </div>
+    <!-- banner end -->
+
+    <!-- about -->
+    <div class="about container" id="about">
+        <div class="about-info">
+            <h2 class="title">О компании</h2>
+            <div class="about-text">
+                <p>«Бездна» — студия хоррор-аттракционов. С 2016 года мы <br> строим квесты, лабиринты и погружения,
+                    после которых вы <br> долго не выключаете свет.</p>
+                <p>Декорации собирают художницы, а звук делают инженерши. <br> Актрисы работают вживую, сценарии мы
+                    пишем вместе с <br> психологами, чтобы страх был сильным, но безопасным.</p>
+                <p>Более 40 000 гостей уже вышли от нас живыми. Почти все.</p>
+                <a class="btn" href="#catalog">Смотреть программы</a>
+            </div>
+        </div>
+        <img src="assets/image/aboutus/about.jpg" alt="about us">
+    </div>
+    <!-- about end -->
+
+    <!-- advantages -->
+    <div class="adv-bg">
+        <div class="adv container">
+            <h2 class="title">Почему к нам</h2>
+            <div class="adv-cards">
+                <div class="adv-card">
+                    <span class="ring r1">98</span>
+                    <h3>% довольных</h3>
+                    <p>Гостей рекомендуют нас </p>
+                </div>
+                <div class="adv-card">
+                    <span class="ring r2">85</span>
+                    <h3>% живых актёров</h3>
+                    <p>Никаких записей, только люди</p>
+                </div>
+                <div class="adv-card">
+                    <span class="ring r3">12</span>
+                    <h3>локаций</h3>
+                    <p>Каждая с уникальным сюжетом</p>
+                </div>
+                <div class="adv-card">
+                    <span class="ring r4">24</span>
+                    <h3>часа поддержки</h3>
+                    <p>Стоп-слово работает всегда</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- advantages end -->
+
+    <!-- catalog -->
+    <div class="catalog container" id="catalog">
+        <h2 class="title">Каталог кошмаров</h2>
+        <input type="radio" name="kind" id="all" checked>
+        <input type="radio" name="kind" id="quest">
+        <input type="radio" name="kind" id="maze">
+        <input type="radio" name="kind" id="immersion">
+        <div class="filter">
+            <label for="all">Все программы</label>
+            <label for="quest">Квесты</label>
+            <label for="maze">Лабиринты</label>
+            <label for="immersion">Погружения</label>
+        </div>
+        <div class="catalog-cards">
+            <div class="catalog-card quest">
+                <img src="assets/image/catalog/card1.jpg" alt="ward №6">
+                <div class="catalog-text">
+                    <span>квест</span>
+                    <h3>Палата №6</h3>
+                    <p>Заброшенная клиника. Найдите выход до обхода.</p>
+                    <div class="price">
+                        <small>180 минут</small>
+                        <h4>29 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+            <div class="catalog-card maze">
+                <img src="assets/image/catalog/card2.jpg" alt="mirror maze">
+                <div class="catalog-text">
+                    <span>лабиринт</span>
+                    <h3>Зеркальный лабиринт</h3>
+                    <p>Отражения живут своей жизнью. Не смотрите им в глаза.</p>
+                    <div class="price">
+                        <small>40 минут</small>
+                        <h4>19 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+            <div class="catalog-card immersion">
+                <img src="assets/image/catalog/card3.jpg" alt="voices in the walls">
+                <div class="catalog-text">
+                    <span>погружение</span>
+                    <h3>Голоса в стенах</h3>
+                    <p>VR-погружение со звуком 360°. Вы слышите их.</p>
+                    <div class="price">
+                        <small>60 минут</small>
+                        <h4>35 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+            <div class="catalog-card quest">
+                <img src="assets/image/catalog/card4.jpg" alt="night in the crypt">
+                <div class="catalog-text">
+                    <span>квест</span>
+                    <h3>Ночь в склепе</h3>
+                    <p>Четыре часа с темнотой наедине. Для смелых компаний.</p>
+                    <div class="price">
+                        <small>240 минут</small>
+                        <h4>42 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+            <div class="catalog-card immersion">
+                <img src="assets/image/catalog/card5.jpg" alt="puppet show">
+                <div class="catalog-text">
+                    <span>погружение</span>
+                    <h3>Кукольный театр</h3>
+                    <p>Спектакль, где зрители — куклы. Роль вам выдадут.</p>
+                    <div class="price">
+                        <small>180 минут</small>
+                        <h4>25 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+            <div class="catalog-card maze">
+                <img src="assets/image/catalog/card6.jpg" alt="dark room">
+                <div class="catalog-text">
+                    <span>лабиринт</span>
+                    <h3>Темная комната</h3>
+                    <p>Полная темнота и тишина. Через десять минут начнётся шёпот.</p>
+                    <div class="price">
+                        <small>120 минут</small>
+                        <h4>39 000 ₽</h4>
+                    </div>
+                    <button class="btn">Рискнуть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- catalog end -->
+
+    <!-- promotion -->
+    <div class="spiral-bg" id="promo">
+        <img src="assets/image/banner/spiral.jpg" alt="spiral" class="spiral">
+        <div class="promo container">
+            <div class="promo-text">
+                <h2 class="title">Пятница, 13-е: скидка 30%</h2>
+                <p>Приходите вдвоём и получите второй билет со скидкой. Акция <br> действует на все программы, пока не
+                    истечёт время.</p>
+                <div class="promo-cards">
+                    <div class="promo-card">
+                        <h3 id="hour"></h3>
+                        <small>часов</small>
+                    </div>
+                    <div class="promo-card">
+                        <h3 id="min"></h3>
+                        <small>минут</small>
+                    </div>
+                    <div class="promo-card">
+                        <h3 id="sec"></h3>
+                        <small>секунд</small>
+                    </div>
+                </div>
+                <button id="discount" class="btn">Получить скидку</button>
+            </div>
+            <p class="digit">-30%</p>
+        </div>
+    </div>
+    <!-- promotion end -->
+
+    <!-- chaperones -->
+    <div class="chaperones container">
+        <h2 class="title">Проводники</h2>
+        <div class="chaperones-cards">
+            <div class="chaperone">
+                <img src="assets/image/staff/staff1.jpg" alt="staff1">
+                <h3>Мара Седых</h3>
+                <p>Главная сценаристка</p>
+            </div>
+            <div class="chaperone">
+                <img src="assets/image/staff/staff2.jpg" alt="staff2">
+                <h3>Глеб Могилёв</h3>
+                <p>Звукорежиссёр</p>
+            </div>
+            <div class="chaperone">
+                <img src="assets/image/staff/staff3.jpg" alt="staff3">
+                <h3>Лилит Нова</h3>
+                <p>Ведущая актриса</p>
+            </div>
+            <div class="chaperone">
+                <img src="assets/image/staff/staff4.jpg" alt="staff4">
+                <h3>Тимур Тень</h3>
+                <p>Менеджер заказов</p>
+            </div>
+        </div>
+    </div>
+    <!-- chaperones end-->
+
+    <!-- reviews -->
+    <div class="reviews-bg" id="reviews">
+        <div class="reviews-block container">
+            <h2 class="title">Отзывы выживших</h2>
+            <div class="reviews">
+                <div class="slider">
+                    <input type="radio" name="reviews" id="review1">
+                    <input type="radio" name="reviews" id="review2">
+                    <input type="radio" name="reviews" id="review3">
+                    <input type="radio" name="reviews" id="review4">
+                    <div class="review slide rev1">
+                        <div class="review-info">
+                            <img src="assets/image/review/avatar1.jpg" alt="anna">
+                            <div class="review-text">
+                                <p>Я кричала так, что потеряла голос. Лучший вечер за год, иду снова.</p>
+                                <small>Анна К.</small>
+                            </div>
+                        </div>
+                        <div class="arrows">
+                            <label for="review4">←</label>
+                            <label for="review2">→</label>
+                        </div>
+                    </div>
+                    <div class="review slide">
+                        <div class="review-info">
+                            <img src="assets/image/review/avatar2.jpg" alt="dima">
+                            <div class="review-text">
+                                <p>От страха и криков глаза лезли из орбит.</p>
+                                <small>Дмитрий Р.</small>
+                            </div>
+                        </div>
+                        <div class="arrows">
+                            <label for="review1">←</label>
+                            <label for="review3">→</label>
+                        </div>
+                    </div>
+                    <div class="review slide">
+                        <div class="review-info">
+                            <img src="assets/image/review/avatar3.jpg" alt="vlad">
+                            <div class="review-text">
+                                <p>После квеста я не спал пару дней — шорохи мерещились отовсюду.</p>
+                                <small>Владислав М.</small>
+                            </div>
+                        </div>
+                        <div class="arrows">
+                            <label for="review2">←</label>
+                            <label for="review4">→</label>
+                        </div>
+                    </div>
+                    <div class="review slide">
+                        <div class="review-info">
+                            <img src="assets/image/review/avatar4.jpg" alt="nikki">
+                            <div class="review-text">
+                                <p>Пошли с парнем: я вышла, а он нет. Наверное, ему очень понравилось там.</p>
+                                <small>Никки Ф.</small>
+                            </div>
+                        </div>
+                        <div class="arrows">
+                            <label for="review3">←</label>
+                            <label for="review1">→</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- reviews end -->
+
+    <!-- partners -->
+    <div class="partners container">
+        <h2 class="title">Партнеры</h2>
+        <div class="partners-cards">
+            <p>ТЕНЬ-ФИЛЬМ</p>
+            <p>НОКТЮРН</p>
+            <p>Гробовщик</p>
+            <p>ЛУННЫЙ ГРИМ</p>
+            <p>Эхо-Звук</p>
+            <p>ВОРОН</p>
+        </div>
+    </div>
+    <!-- partners end -->
+
+    <!-- news start -->
+    <div class="news-bg">
+        <div class="news container">
+            <h2 class="title">Новости из бездны</h2>
+            <div class="news-cards">
+                <div class="news-card">
+                    <img src="assets/image/news/news1.jpg" alt="news1">
+                    <div class="news-text">
+                        <span>20 ноября 2026</span>
+                        <h3>Открылась «Палата №6»</h3>
+                        <p>Новый квест уже принимает гостей. Первые сеансы раскупили за сутки.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="assets/image/news/news2.jpg" alt="news2">
+                    <div class="news-text">
+                        <span>12 ноября 2026</span>
+                        <h3>Мы победили в номинации «Страх года»</h3>
+                        <p>Жюри отметило работу со звуком и живых актёров.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="assets/image/news/news3.jpg" alt="news3">
+                    <div class="news-text">
+                        <span>5 ноября 2026</span>
+                        <h3>Набор актёров</h3>
+                        <p>Ищем людей, которые умеют пугать, не повышая голоса.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="assets/image/news/news4.jpg" alt="news4">
+                    <div class="news-text">
+                        <span>29 октября 2026</span>
+                        <h3>Хэллоуин: 5 000 гостей</h3>
+                        <p>Рекорд студии. Спасибо всем, кто выбрался.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <img src="assets/image/news/news5.jpg" alt="news5">
+                    <div class="news-text">
+                        <span>15 октября 2026</span>
+                        <h3>Новое VR-оборудование</h3>
+                        <p>Теперь картинка стала ещё чётче. Это не всегда хорошо.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- news end -->
+
+    <!-- faq -->
+    <div class="faq-block container">
+        <h2 class="title">Вопросы и ответы</h2>
+        <div class="faq">
+            <details open>
+                <summary>Это безопасно?</summary>
+                <p>Да. У каждой программы есть стоп-слово, камеры и дежурный проводник. Любой гость может выйти в любую
+                    секунду.</p>
+            </details>
+            <details>
+                <summary>С какого возраста можно?</summary>
+                <p>С 16 лет. Гостей младше 18 пускаем в сопровождении взрослого.</p>
+            </details>
+            <details>
+                <summary>Сколько человек в группе?</summary>
+                <p>От 1 до 6 человек. Одиночкам мы желаем удачи.</p>
+            </details>
+            <details>
+                <summary>Можно отменить заказ?</summary>
+                <p>Да, бесплатно за сутки до сеанса. Перенести время можно по телефону.</p>
+            </details>
+            <details>
+                <summary>Что взять с собой?</summary>
+                <p>Удобную обувь и крепкие нервы. Остальное выдадим на входе.</p>
+            </details>
+        </div>
+    </div>
+    <!-- faq end -->
+
+    <!-- mailing -->
+    <div class="spiral-bg">
+        <img class="spiral" src="assets/image/banner/spiral.jpg" alt="spiral">
+        <div class="mailing container">
+            <h2 class="title">Мы напишем вам ночью</h2>
+            <p>Подпишитесь и получайте новые квесты и скидки первыми.</p>
+            <form class="mailing-form">
+                <input type="email" placeholder="Ваш email" required>
+                <button type="submit" class="btn">Подписаться</button>
+            </form>
+        </div>
+    </div>
+    <!-- mailing end -->
+
+    <!-- contact -->
+    <div class="contact-block container" id="contact">
+        <h2 class="title">Контакты</h2>
+        <div class="contact">
+            <div class="contact-info">
+                <small>Адрес</small>
+                <p>г. Москва, ул. Тёмная, д. 13</p>
+                <small>Почта</small>
+                <a href="mailto:scary@bezdna.ru">scary@bezdna.ru</a>
+                <small>Телефон</small>
+                <a href="tel:+78005553535">8 (800) 555-35-35</a>
+                <small>Режим работы</small>
+                <p>Ежедневно с 18:00 до 06:00</p>
+            </div>
+            <img src="assets/image/banner/map.png" alt="map">
+        </div>
+    </div>
+    <!-- contact end-->
+
+    <!-- footer -->
+    <footer>
+        <img class="drip" src="assets/image/footer/drip.png" alt="drip">
+        <div class="footer container">
+            <h2>Оно все еще смотрит</h2>
+            <p>Вы на сайте уже <span id="stopwatch"></span> сек. Мы считаем.</p>
+            <p>Сейчас на сайте: 3 человека. И ещё один.</p>
+            <p class="copyright">© 2026 «Бездна». Разработчица: Карпушина Алиса, группа 327</p>
+            <button class="calm btn2">Мне слишком страшно</button>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- button up -->
+    <a href="#" class="up">↑</a>
+    <!-- button up end -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
