@@ -975,6 +975,24 @@ footer {
 
 /* button up end */
 
+/* jump scare */
+.scare {
+    display: none;
+    position: fixed;
+    top: 0;
+    height: 100%;
+    z-index: 100;
+    object-fit: cover;
+    left: 50%;
+    transform: translateX(-50%);
+    mix-blend-mode: screen;
+}
+
+.on {
+    display: block;
+}
+/* jump scare end */
+
 /* animation */
 @keyframes blink {
 

@@ -1,6 +1,7 @@
-function f(name) {
+function f(name){
     return document.querySelector(name);
 }
+
 // timer
 let hour = f("#hour");
 let min = f("#min");
@@ -64,4 +65,44 @@ let discount = f('#discount');
 discount.addEventListener("click", () =>{
     alert('Промокод уже лежит у вас на столе. В следующий раз закрывайте дверь.')
 })
-// alert discount
+// alert discount end
+ 
+// jump scare
+let scareimg = f('.scare');
+let scare_faces = ['assets/image/scare/scare1.jpg', 'assets/image/scare/scare2.jpg','assets/image/scare/scare3.jpg', 'assets/image/scare/scare4.jpg', 'assets/image/scare/scare5.jpg'];
+let scare_timer = 0;
+let calm = false;
+let btn_calm = f('#calm');
+let catalog_btns = document.querySelectorAll('.catalog-text button');
+catalog_btns.forEach(btn => {
+    btn.addEventListener('click', ()=> {
+        if(calm) {
+            return;
+        };
+        setTimeout(()=> {
+            jumpscare();
+        }, 1000);
+    })
+})
+btn_calm.addEventListener("click", ()=> {
+    calm = !calm;
+    btn_calm.textContent = calm ? "Вернуть страх" : "Мне слишком страшно";
+});
+function jumpscare() {
+    scareimg.src = scare_faces[Math.floor(Math.random()*scare_faces.length)];
+    scareimg.classList.add('on');
+    setTimeout(()=> {
+        scareimg.classList.remove('on');
+    }, 80);
+}
+setInterval(() => {
+    if(calm) {
+        return;
+    };
+    scare_timer++;
+    if (scare_timer == 12) {
+        jumpscare();
+        scare_timer = 0;
+    }
+}, 1000);
+// jump scare end
