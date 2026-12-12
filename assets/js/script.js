@@ -100,7 +100,7 @@ setInterval(() => {
         return;
     };
     scare_timer++;
-    if (scare_timer == 12) {
+    if (scare_timer == 11) {
         jumpscare();
         scare_timer = 0;
     }
